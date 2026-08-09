@@ -64,6 +64,11 @@
   .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;margin:10px 0}
   .legend span{display:flex;align-items:center;gap:6px}
   .dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+  .fotos{margin:12px 0 4px;padding:10px 12px;background:var(--arena);border-radius:8px}
+  .fotos b{display:block;font-size:.8rem;color:var(--azul2);margin-bottom:6px;letter-spacing:.03em}
+  .fotos a{display:inline-block;background:#fff;border:1px solid var(--linea);border-radius:20px;
+     padding:5px 13px;margin:3px 5px 3px 0;font-size:.83rem;text-decoration:none;color:var(--azul2)}
+  .fotos a:hover{background:var(--azul);color:#fff;border-color:var(--azul)}
   footer{color:var(--gris);font-size:.82rem;text-align:center;padding:24px}
   @media print{iframe.map{display:none}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
@@ -82,8 +87,8 @@
 <p>Google Maps limita el número de paradas por enlace, así que la ruta va en <strong>dos tramos</strong>. Ábrelos en el móvil y guárdalos:</p>
 <p><a href="https://www.google.com/maps/dir/Cambrils/Roses,+Girona/Portlligat,+Cadaqués/Saintes-Maries-de-la-Mer/Peymeinade/Menton/Zoom+Torino,+Cumiana"><strong>▶ TRAMO 1 — IDA (10-15 ago)</strong></a><br>
 <span class="meta">Cambrils → Roses → Portlligat → Saintes-Maries → Peymeinade → Menton → Zoom Torino</span></p>
-<p><a href="https://www.google.com/maps/dir/Zoom+Torino,+Cumiana/Esterel+Caravaning,+Agay/Le+Grau-du-Roi/Réserve+Africaine+de+Sigean/Narbonne-Plage/L'Estartit/Cambrils"><strong>▶ TRAMO 2 — VUELTA (18-23 ago)</strong></a><br>
-<span class="meta">Zoom Torino → Agay → L'Espiguette → Sigean → Narbonne-Plage → L'Estartit → Cambrils</span></p>
+<p><a href="https://www.google.com/maps/dir/Zoom+Torino,+Cumiana/Camping+La+Baume+La+Palmeraie,+Fréjus/Le+Grau-du-Roi/Réserve+Africaine+de+Sigean/Narbonne-Plage/L'Estartit/Cambrils"><strong>▶ TRAMO 2 — VUELTA (18-23 ago)</strong></a><br>
+<span class="meta">Zoom Torino → Fréjus (La Baume) → L'Espiguette → Sigean → Narbonne-Plage → L'Estartit → Cambrils</span></p>
 <div class="tip"><strong>Para tener todas las paradas en un solo mapa con notas:</strong> descarga el archivo <code>ruta-google-my-maps.csv</code> que acompaña a este documento e impórtalo en <a href="https://www.google.com/mymaps">Google My Maps</a> → <em>Crear un mapa nuevo</em> → <em>Importar</em> → selecciona el CSV → columna de ubicación: <strong>Direccion</strong> → título del marcador: <strong>Parada</strong>. Te queda un mapa con las 21 paradas, precios, horarios y avisos, que puedes abrir desde el móvil.</div>
 </div>
 
@@ -101,17 +106,17 @@
 
 <tr><td><strong>Vie 14</strong></td><td><span class="badge v">Animales</span> <span class="badge m">Amigos</span></td><td>Saintes-Maries → Peymeinade</td><td>~3 h<br><span class="meta">250 km</span></td><td>14:00 → <strong>18:00</strong></td><td>🇫🇷 <strong>Francia</strong></td><td>Mañana: <strong>flamencos Pont de Gau</strong> · Tarde: viaje · Noche: amigos</td><td>Casa de amigos / área Grasse</td><td>—</td><td>Que reserven ellos</td></tr>
 
-<tr><td><strong>Sáb 15</strong></td><td><span class="badge g">Tránsito</span> <span class="badge r">Ferragosto</span></td><td>Peymeinade → Menton → Cumiana</td><td>~3 h 15<br><span class="meta">280 km</span></td><td><strong>12:00 → 17:00</strong><br><span class="meta">salida tardía tras la noche con amigos</span></td><td>🇫🇷→🇮🇹 <strong>Italia</strong><br><span class="meta">cruce en Ventimiglia ~14:30</span></td><td>Comida en <strong>Menton</strong> · cruce por Ventimiglia · llegada Italia</td><td>Área camper Zoom Torino</td><td>Combo desde 35 €/pers.</td><td><strong>La mejor</strong></td></tr>
+<tr><td><strong>Sáb 15</strong></td><td><span class="badge g">Tránsito</span> <span class="badge r">Ferragosto</span></td><td>Peymeinade → Menton → Cumiana</td><td>~3 h 15<br><span class="meta">280 km</span></td><td><strong>12:00 → 17:00</strong><br><span class="meta">salida tardía tras la noche con amigos</span></td><td>🇫🇷→🇮🇹 <strong>Italia</strong><br><span class="meta">cruce en Ventimiglia ~14:30</span></td><td>Comida en <strong>Menton</strong> · cruce por Ventimiglia · llegada Italia</td><td><strong>Área camper Zoom Torino</strong><br><span class="badge v">✓ reservado 15-18</span></td><td>Combo desde 35 €/pers.</td><td><strong>La mejor</strong></td></tr>
 
-<tr><td><strong>Dom 16</strong></td><td><span class="badge v">Animales</span> <span class="badge">Acuático</span></td><td>— local —</td><td>0 km</td><td>10:00 → 18:00</td><td>🇮🇹 <strong>Italia</strong></td><td><strong>Zoom Torino día completo</strong>: hábitats, pingüinos, hipopótamos</td><td>Área camper Zoom Torino</td><td>20 €/pers. (26 € con piscinas)</td><td>Cena en Pinerolo</td></tr>
+<tr><td><strong>Dom 16</strong></td><td><span class="badge v">Animales</span> <span class="badge">Acuático</span></td><td>— local —</td><td>0 km</td><td>10:00 → 18:00</td><td>🇮🇹 <strong>Italia</strong></td><td><strong>Zoom Torino día completo</strong>: hábitats, pingüinos, hipopótamos</td><td><strong>Área camper Zoom Torino</strong><br><span class="badge v">✓ reservado 15-18</span></td><td>20 €/pers. (26 € con piscinas)</td><td>Cena en Pinerolo</td></tr>
 
-<tr><td><strong>Lun 17</strong></td><td><span class="badge">Acuático</span></td><td>— local —</td><td>~15 min<br><span class="meta">a Pinerolo</span></td><td>libre</td><td>🇮🇹 <strong>Italia</strong></td><td>2º día de Zoom (piscinas, incluido en el combo) o día tranquilo</td><td>Área Zoom / Pinerolo / Varisella</td><td>10-35 €</td><td><strong>Cena fuera</strong>: Alexander o Turín</td></tr>
+<tr><td><strong>Lun 17</strong></td><td><span class="badge">Acuático</span></td><td>— local —</td><td>~15 min<br><span class="meta">a Pinerolo</span></td><td>libre</td><td>🇮🇹 <strong>Italia</strong></td><td>2º día de Zoom (piscinas, incluido en el combo) o día tranquilo</td><td><strong>Área camper Zoom Torino</strong><br><span class="badge v">✓ reservado 15-18</span></td><td>reservado</td><td><strong>Cena fuera</strong>: Alexander o Turín</td></tr>
 
-<tr><td><strong>Mar 18</strong></td><td><span class="badge g">Tránsito</span> <span class="badge">Acuático</span></td><td>Cumiana → Agay</td><td><span class="badge r">~4 h 30</span><br><span class="meta">400 km</span></td><td>9:00 → 14:00</td><td>🇮🇹→🇫🇷 <strong>Francia</strong><br><span class="meta">cruce en Ventimiglia</span></td><td>Tarde: piscinas y toboganes del camping</td><td><strong>Esterel Caravaning</strong>, Agay</td><td>80 €</td><td>Crêperie de Gaëlle</td></tr>
+<tr><td><strong>Mar 18</strong></td><td><span class="badge g">Tránsito</span> <span class="badge">Acuático</span></td><td>Cumiana → Fréjus</td><td><span class="badge r">~4 h 30</span><br><span class="meta">400 km</span></td><td>9:00 → 14:00</td><td>🇮🇹→🇫🇷 <strong>Francia</strong><br><span class="meta">cruce en Ventimiglia</span></td><td>Tarde: <strong>8 toboganes</strong> y 5 piscinas del camping</td><td><strong>La Baume - La Palmeraie 5★</strong><br><span class="badge v">✓ reservado</span></td><td>reservado</td><td>Crêperie de Gaëlle</td></tr>
 
-<tr><td><strong>Mié 19</strong></td><td><span class="badge">Acuático</span> <span class="badge p">Playa</span></td><td>— local —</td><td>0 km</td><td>libre</td><td>🇫🇷 <strong>Francia</strong></td><td>Parque acuático del camping + playa del Estérel</td><td><strong>Esterel Caravaning</strong>, Agay</td><td>80 €</td><td>Free d'Home (St-Raphaël)</td></tr>
+<tr><td><strong>Mié 19</strong></td><td><span class="badge">Acuático</span> <span class="badge p">Playa</span></td><td>— local —</td><td>0 km</td><td>libre</td><td>🇫🇷 <strong>Francia</strong></td><td>Parque acuático del camping + playa (Base Nature o Estérel)</td><td><strong>La Baume - La Palmeraie 5★</strong><br><span class="badge v">✓ reservado</span></td><td>reservado</td><td>Free d'Home (St-Raphaël)</td></tr>
 
-<tr><td><strong>Jue 20</strong></td><td><span class="badge p">Playa salvaje</span></td><td>Agay → L'Espiguette</td><td>~2 h 45<br><span class="meta">270 km</span></td><td>9:30 → 12:15</td><td>🇫🇷 <strong>Francia</strong></td><td>Tarde: dunas y playa infinita de L'Espiguette</td><td>Aire cercana <span class="badge r">verificar Park4Night</span></td><td>~10-15 €</td><td>Cocinar en van</td></tr>
+<tr><td><strong>Jue 20</strong></td><td><span class="badge p">Playa salvaje</span></td><td>Fréjus → L'Espiguette</td><td>~2 h 45<br><span class="meta">270 km</span></td><td>9:30 → 12:15</td><td>🇫🇷 <strong>Francia</strong></td><td>Tarde: dunas y playa infinita de L'Espiguette</td><td>Aire cercana <span class="badge r">verificar Park4Night</span></td><td>~10-15 €</td><td>Cocinar en van</td></tr>
 
 <tr><td><strong>Vie 21</strong></td><td><span class="badge v">Animales</span> <span class="badge m">Salinas rosas</span></td><td>L'Espiguette → Sigean</td><td>~1 h 30<br><span class="meta">120 km</span></td><td>9:30 → 11:00</td><td>🇫🇷 <strong>Francia</strong></td><td>Mañana: <strong>safari Sigean</strong> (en la van) · Tarde: <strong>Salin de Gruissan</strong> rosa</td><td>Narbonne-Plage (117 pl.) o Gruissan</td><td>8-15 €</td><td>Cocinar en van</td></tr>
 
@@ -148,8 +153,8 @@
 <ul>
 <li><strong>Casa-Museo Dalí</strong> (12 ago) — reserva de día y hora obligatoria. Niño de 5 años gratis.</li>
 <li><strong>Alojamiento 10-11 ago</strong> — Autocaravaning Empuriabrava está completo. Ver tabla de alternativas arriba; la municipal de Roses abre 24 h sin reserva.</li>
-<li><strong>Esterel Caravaning</strong> (18-19 ago) — 160 € las 2 noches.</li>
-<li><strong>Zoom Torino</strong> — reserva de fecha obligatoria. Combo área camper + 2 días parque desde 35 €/persona.</li>
+<li><span class="badge v">✓ HECHO</span> <strong>Zoom Torino</strong> — área camper reservada <strong>del 15 al 18</strong> (3 noches: 15, 16 y 17).</li>
+<li><span class="badge v">✓ HECHO</span> <strong>La Baume - La Palmeraie 5★</strong> — reservado <strong>del 18 al 20</strong> (2 noches: 18 y 19).</li>
 <li><strong>Gafas de eclipse ISO 12312-2</strong>.</li>
 </ul>
 </div>
@@ -177,6 +182,11 @@
     <li><b class="h">16:00</b> Opción B: playa de Empuriabrava o paseo por sus canales navegables.</li>
     <li><b class="h">20:30</b> Cena. Castelló d'Empúries (pueblo medieval) está a 5 min si queréis cenar fuera.</li>
   </ul>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Aiguamolls+de+l%27Empord%C3%A0+observatorio+aves&tbm=isch">Aiguamolls de l'Empordà</a>
+    <a href="https://www.google.com/search?q=playa+Empuriabrava+canales&tbm=isch">Playa y canales de Empuriabrava</a>
+    <a href="https://www.google.com/search?q=Castell%C3%B3+d%27Emp%C3%BAries+centro+medieval&tbm=isch">Castelló d'Empúries</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Aiguamolls+de+l'Empordà+El+Cortalet&z=12&output=embed"></iframe>
 </div>
 
@@ -188,6 +198,11 @@
     <li><b class="h">todo el día</b> Zonas <em>Pirate Island</em> (barco pirata, piscina de olas) y <em>Tropic Island</em>, con mini-toboganes y mini-raftings con flotador para peques.</li>
     <li><b class="h">19:00</b> Cierre. Vuelta a Empuriabrava.</li>
   </ul>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Aquabrava+Roses+toboganes&tbm=isch">Aquabrava toboganes</a>
+    <a href="https://www.google.com/search?q=Aquabrava+Pirate+Island+barco+pirata&tbm=isch">Pirate Island</a>
+    <a href="https://www.google.com/search?q=playa+Roses+Girona&tbm=isch">Playa de Roses</a>
+  </div>
   <p class="meta">Abierto hasta el 13 sep, 10:00-19:00 · <a href="https://www.aquabrava.com/">aquabrava.com</a></p>
 </div>
 
@@ -204,6 +219,11 @@
   </ul>
   <div class="warn">Para ver el máximo hace falta <strong>horizonte despejado al oeste</strong>, y la bahía de Portlligat/Cadaqués mira al este: la sierra de Rodes puede tapar el Sol antes. Subid a un punto alto de la carretera Cadaqués-Roses. <strong>Gafas homologadas ISO 12312-2 obligatorias</strong> durante toda la observación.</div>
   <div class="warn">Con autocaravana <strong>no se puede circular por el casco de Cadaqués</strong>. Y del 20 jun al 31 ago la carretera al <strong>faro de Cap de Creus está cerrada a vehículos</strong>: se sube en lanzadera (8 €, pago in situ) desde el Parking 4 o Portlligat.</div>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Cadaqu%C3%A9s+pueblo+blanco&tbm=isch">Cadaqués</a>
+    <a href="https://www.google.com/search?q=Casa+Museu+Salvador+Dal%C3%AD+Portlligat&tbm=isch">Casa Dalí de Portlligat</a>
+    <a href="https://www.google.com/search?q=Cap+de+Creus+faro+paisaje&tbm=isch">Cap de Creus</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Portlligat,+Cadaqués&z=13&output=embed"></iframe>
 </div>
 
@@ -215,6 +235,11 @@
     <li><b class="h">12:00</b> Llegada a <strong>Chemin du Clos du Rhône, 13460 Saintes-Maries-de-la-Mer</strong> (Park4Night). ~9,50 €/noche, servicios, acceso directo a la playa, a 2 km del pueblo.</li>
     <li><b class="h">tarde</b> Playa. Los flamencos se dejan para mañana por la mañana.</li>
   </ul>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Saintes-Maries-de-la-Mer+plage&tbm=isch">Playa de Saintes-Maries</a>
+    <a href="https://www.google.com/search?q=Saintes-Maries-de-la-Mer+village+%C3%A9glise&tbm=isch">El pueblo y su iglesia</a>
+    <a href="https://www.google.com/search?q=Camargue+chevaux+blancs+taureaux&tbm=isch">Caballos blancos de Camargue</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Saintes-Maries-de-la-Mer&z=12&output=embed"></iframe>
 </div>
 
@@ -228,6 +253,11 @@
     <li><b class="h">18:00</b> Llegada a <strong>6 Impasse du Hameau, 06530 Peymeinade</strong>.</li>
   </ul>
   <div class="tip">Pregunta a tus amigos por el acceso y aparcamiento de la autocaravana: las calles del interior de la Costa Azul suelen ser estrechas. Alternativa: áreas cerca de Grasse.</div>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Parc+ornithologique+Pont+de+Gau+flamants+roses&tbm=isch">Flamencos de Pont de Gau</a>
+    <a href="https://www.google.com/search?q=Peymeinade+village&tbm=isch">Peymeinade</a>
+    <a href="https://www.google.com/search?q=Grasse+vieille+ville+parfum&tbm=isch">Grasse (al lado)</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Peymeinade,+France&z=13&output=embed"></iframe>
 </div>
 
@@ -238,10 +268,15 @@
     <li><b class="h">12:00</b> Salida de Peymeinade sin prisas, tras la mañana con los amigos.</li>
     <li><b class="h">13:00</b> <strong>Menton</strong>: comida y paseo (jardines, casco de colores). Aparca en las afueras y entra andando — el centro está colapsado en agosto y es de calles estrechas.</li>
     <li><b class="h">14:30</b> Cruce por Ventimiglia. Autopista de costa (A10) y luego A6 hacia Turín: <strong>sin puertos de montaña</strong>, todo túneles y viaductos.</li>
-    <li><b class="h">17:00</b> Llegada a <strong>Cumiana</strong>. Instalación en el área camper del propio Zoom (videovigilada, luz, carga y descarga).</li>
+    <li><b class="h">17:00</b> Llegada a <strong>Cumiana</strong>. Instalación en el área camper del propio Zoom (videovigilada, luz, carga y descarga). <span class="badge v">✓ RESERVADO del 15 al 18</span></li>
   </ul>
   <div class="tip"><strong>Salir a las 12:00 juega a favor.</strong> El 15 de agosto es <strong>Ferragosto</strong>, la mayor fiesta del verano en Italia, y en 2026 cae en sábado. La previsión oficial marca <strong>bollino rosso en las autopistas italianas de 7:00 a 13:00</strong>: saliendo a mediodía cruzáis la frontera hacia las 14:30 y os saltáis justo esa franja.</div>
   <div class="warn">Aun así, la tarde del 15 también registra <strong>tráfico intenso</strong> (se solapan últimas salidas y primeros regresos). Cuenta con margen: la llegada puede irse a las 18:00. Además, muchos comercios y restaurantes cierran por Ferragosto — cena prevista en la autocaravana o comprado antes.</div>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Menton+vieille+ville+fa%C3%A7ades+color%C3%A9es&tbm=isch">Menton casco antiguo</a>
+    <a href="https://www.google.com/search?q=Menton+jardin+Serre+de+la+Madone&tbm=isch">Jardines de Menton</a>
+    <a href="https://www.google.com/search?q=Ventimiglia+costa+ligure&tbm=isch">Costa de Ventimiglia</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Menton,+France&z=13&output=embed"></iframe>
 </div>
 
@@ -255,44 +290,60 @@
     <li><b class="h">cena</b> Bajar a <strong>Pinerolo</strong> (15 min) — ver sección sin gluten.</li>
   </ul>
   <p class="meta">Entrada 20 €/persona (parque a pie) · 26 €/persona (parque + piscinas) · gratis menores de 4 · <a href="https://www.zoomtorino.it/">zoomtorino.it</a></p>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=Zoom+Torino+bioparco+pinguini+Bolder+Beach&tbm=isch">Zoom: pingüinos</a>
+    <a href="https://www.google.com/search?q=Zoom+Torino+ippopotami+Malawi+Beach&tbm=isch">Zoom: hipopótamos</a>
+    <a href="https://www.google.com/search?q=Zoom+Torino+Cascate+Zambesi+piscine&tbm=isch">Zoom: zona acuática</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Zoom+Torino+Cumiana&z=12&output=embed"></iframe>
 </div>
 
 <div class="day acuatico">
-  <h3><span class="n">Lun 17</span> Día libre en Piamonte</h3>
-  <div class="meta">0-15 min · <span class="badge">Acuático</span></div>
+  <h3><span class="n">Lun 17</span> Día libre en Piamonte <span class="badge v">✓ 3ª noche reservada</span></h3>
+  <div class="meta">0-15 min · <span class="badge">Acuático</span> · última noche en el área de Zoom (salida el 18)</div>
   <ul class="sched">
     <li><b class="h">opción A</b> <strong>Segundo día en Zoom</strong> centrado en las piscinas y zonas de agua. El combo del área camper ya incluye 2 días consecutivos de parque, así que no cuesta más.</li>
     <li><b class="h">opción B</b> Día tranquilo en la autocaravana + tarde en <strong>Pinerolo</strong> o <strong>Turín</strong>.</li>
     <li><b class="h">cena</b> La mejor noche del viaje para comer fuera sin gluten.</li>
+    <li><b class="h">ojo</b> Deja la autocaravana lista y las aguas vaciadas: mañana toca la etapa más larga del viaje (~4 h 30 hasta Fréjus).</li>
   </ul>
 </div>
 
 <div class="day acuatico">
-  <h3><span class="n">Mar 18</span> Cumiana → Agay (Esterel Caravaning)</h3>
+  <h3><span class="n">Mar 18</span> Cumiana → Fréjus (La Baume - La Palmeraie) <span class="badge v">✓ RESERVADO</span></h3>
   <div class="meta">~4 h 30 · 400 km · <span class="badge r">etapa más larga</span> <span class="badge">Acuático</span></div>
   <ul class="sched">
     <li><b class="h">9:00</b> Salida temprano. Ruta por Savona y la costa de Liguria (A6 + A10), sin puertos.</li>
-    <li><b class="h">14:00</b> Llegada a <strong>Esterel Caravaning</strong> (Agay, St-Raphaël), 5★, 19 ha, 164 plazas de autocaravana.</li>
-    <li><b class="h">tarde</b> Parque acuático del camping: <strong>tobogán de 72 m con looping</strong>, dos pentagliss grandes, zona de toboganes infantiles, Black Hole, pataugeoire cubierta y 5 piscinas (2 climatizadas).</li>
+    <li><b class="h">14:00</b> Llegada a <strong>Camping La Baume - La Palmeraie 5★</strong> (Capfun, Fréjus). <strong>Reservado del 18 al 20</strong> = 2 noches.</li>
+    <li><b class="h">tarde</b> Parque acuático: <strong>8 toboganes</strong>, 5 piscinas (2 climatizadas y 2 cubiertas), splash pool infantil, 3 jacuzzis y hammam. Son dos complejos acuáticos separados.</li>
   </ul>
-  <div class="tip">Con paradas reales (gasolina, baños, estirar piernas), calcula ~5 h 30 de jornada. Sal a primera hora para evitar el calor de mediodía.</div>
-  <p class="meta">80 €/noche · <a href="https://www.esterel-caravaning.fr/">esterel-caravaning.fr</a></p>
-  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Esterel+Caravaning+Agay&z=12&output=embed"></iframe>
+  <div class="tip">Con paradas reales (gasolina, baños, estirar piernas), calcula ~5 h 30 de jornada. Sal a primera hora para evitar el calor de mediodía. Confirma la <strong>hora de check-in</strong> del camping: muchos 5★ no admiten entrada antes de las 14:00-15:00.</div>
+  <p class="meta"><a href="https://www.labaume-lapalmeraie.com/">labaume-lapalmeraie.com</a> · Fréjus, Var</p>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=La+Baume+La+Palmeraie+Fr%C3%A9jus+parc+aquatique+toboggans&tbm=isch">La Baume: parque acuático</a>
+    <a href="https://www.google.com/search?q=Fr%C3%A9jus+plage+base+nature&tbm=isch">Playas de Fréjus</a>
+    <a href="https://www.google.com/search?q=massif+de+l%27Esterel+roches+rouges+mer&tbm=isch">Macizo del Estérel</a>
+  </div>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Camping+La+Baume+La+Palmeraie+Fréjus&z=12&output=embed"></iframe>
 </div>
 
 <div class="day acuatico">
-  <h3><span class="n">Mié 19</span> Agay: toboganes y playa</h3>
-  <div class="meta">0 km · <span class="badge">Acuático</span> <span class="badge p">Playa</span></div>
+  <h3><span class="n">Mié 19</span> Fréjus: toboganes y playa <span class="badge v">✓ RESERVADO</span></h3>
+  <div class="meta">0 km · <span class="badge">Acuático</span> <span class="badge p">Playa</span> · 2ª noche en La Baume</div>
   <ul class="sched">
-    <li><b class="h">mañana</b> Parque acuático del camping.</li>
-    <li><b class="h">tarde</b> Playa del <strong>Estérel</strong>: calas de roca roja (Le Dramont, Anthéor). Llegar temprano, en agosto se llenan. Escarpines recomendables.</li>
+    <li><b class="h">mañana</b> Parque acuático del camping: los 8 toboganes y las piscinas. Las 2 cubiertas van bien si sopla el mistral.</li>
+    <li><b class="h">tarde</b> Playa. <strong>Base Nature de Fréjus</strong> (arena, amplia, cómoda con niños) o las calas de roca roja del <strong>Estérel</strong> (Le Dramont, Anthéor) a 15-20 min. Llegar temprano, en agosto se llenan. Escarpines recomendables en las de roca.</li>
   </ul>
   <div class="tip">Peymeinade está a ~1 h por si repetís con los amigos.</div>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=La+Baume+La+Palmeraie+piscines+toboggans&tbm=isch">Piscinas de La Baume</a>
+    <a href="https://www.google.com/search?q=Base+Nature+Fr%C3%A9jus+plage&tbm=isch">Base Nature de Fréjus</a>
+    <a href="https://www.google.com/search?q=Le+Dramont+Ant%C3%A9or+calanque+roche+rouge&tbm=isch">Calas del Estérel</a>
+  </div>
 </div>
 
 <div class="day playa">
-  <h3><span class="n">Jue 20</span> Agay → L'Espiguette (Le Grau-du-Roi)</h3>
+  <h3><span class="n">Jue 20</span> Fréjus → L'Espiguette (Le Grau-du-Roi)</h3>
   <div class="meta">~2 h 45 · 270 km · <span class="badge p">Playa salvaje</span></div>
   <ul class="sched">
     <li><b class="h">9:30</b> Salida.</li>
@@ -300,6 +351,11 @@
     <li><b class="h">tarde</b> Playa y dunas.</li>
   </ul>
   <div class="warn">El parking de la playa es de pago y <strong>restringe la pernocta</strong>. Localiza una aire cercana en <strong>Park4Night</strong> antes de llegar. Alternativa con plaza garantizada: área de <strong>Carnon/Palavas</strong> (130 plazas, servicios completos, playa poco profunda ideal para el niño), aunque es zona urbana y concurrida.</div>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=plage+de+l%27Espiguette+dunes&tbm=isch">Dunas de L'Espiguette</a>
+    <a href="https://www.google.com/search?q=phare+de+l%27Espiguette+Grau-du-Roi&tbm=isch">Faro de L'Espiguette</a>
+    <a href="https://www.google.com/search?q=Le+Grau-du-Roi+port+canal&tbm=isch">Le Grau-du-Roi</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Plage+de+l'Espiguette&z=12&output=embed"></iframe>
 </div>
 
@@ -312,6 +368,11 @@
     <li><b class="h">16:00</b> <strong>Salin de Gruissan</strong>, a 15 min. El agua rosa la produce el alga <em>Dunaliella salina</em>, rica en betacaroteno, que resiste concentraciones altísimas de sal. <strong>El rosa es más intenso en verano.</strong> Visita guiada a pie de 1h15; también hay visitas en patinete eléctrico todoterreno. Punto de observación de <strong>flamencos</strong>: la misma alga alimenta a los crustáceos de los que ellos se alimentan, y de ahí su color.<br><span class="meta">12,80 € adulto · 9,90 € (8-13) · <strong>gratis hasta 7 años</strong></span></li>
     <li><b class="h">noche</b> <strong>Narbonne-Plage</strong> (117 plazas, 10 €/24 h, sin reservas, pago con tarjeta al salir) o Gruissan (8-15 €).</li>
   </ul>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=salin+de+Gruissan+rose+salines&tbm=isch">Salinas rosas de Gruissan</a>
+    <a href="https://www.google.com/search?q=R%C3%A9serve+africaine+de+Sigean+safari+girafes+lions&tbm=isch">Safari de Sigean</a>
+    <a href="https://www.google.com/search?q=Gruissan+village+circulade+chalets+plage&tbm=isch">Pueblo de Gruissan</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Salin+de+Gruissan&z=12&output=embed"></iframe>
 </div>
 
@@ -324,6 +385,14 @@
     <li><b class="h">tarde</b> Playa larga frente a las Illes Medes. Última noche del viaje.</li>
   </ul>
   <p class="meta">12-20 €/noche según parcela (+2-8 € fines de semana, +4 € electricidad)</p>
+  <div class="tip"><strong>💦 Opción alternativa para las 2 últimas noches: Camping La Sirène 5★ (Argelès-sur-Mer)</strong><br>
+  Si os habéis quedado con ganas de más toboganes, este queda <strong>de camino a casa</strong> (a ~1 h de Sigean, justo antes de la frontera española) y podría sustituir a Narbonne-Plage y L'Estartit los días 21-22. Tiene un <strong>complejo acuático tropical de 10.000 m²</strong> con varios toboganes, incluidos <strong>3 toboganes gigantes de 8 m de altura</strong>, 2 piscinas cubiertas climatizadas (una solo adultos), piscina infantil y pataugeoire. 990 plazas en 23 ha, a 900 m de la playa. Abierto hasta el 20 de septiembre. Ventaja añadida: acorta la última etapa a casa.<br>
+  <span class="meta">Contrapartida: 990 plazas significa mucho ambiente y ruido; si buscáis cerrar el viaje con calma, L'Estartit es más tranquilo.</span></div>
+  <div class="fotos"><b>📷 VER FOTOS DE ESTE DÍA</b>
+    <a href="https://www.google.com/search?q=L%27Estartit+playa+Illes+Medes&tbm=isch">L'Estartit e Illes Medes</a>
+    <a href="https://www.google.com/search?q=platja+de+Pals+Girona&tbm=isch">Playa de Pals</a>
+    <a href="https://www.google.com/search?q=Torroella+de+Montgr%C3%AD+castillo&tbm=isch">Montgrí</a>
+  </div>
   <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=L'Estartit&z=12&output=embed"></iframe>
 </div>
 
@@ -356,7 +425,9 @@
 <li><input type="checkbox"> DNI/pasaportes, permiso de conducir, tarjeta sanitaria europea (TSE)</li>
 <li><input type="checkbox"> Seguro y asistencia en carretera (cobertura Italia)</li>
 <li><input type="checkbox"> Ficha técnica, ITV, triángulos, chalecos reflectantes (2)</li>
-<li><input type="checkbox"> Peajes: efectivo y tarjeta para autopistas FR e IT</li>
+<li><input type="checkbox"> Peajes: <strong>efectivo y tarjeta</strong> (ni FR ni IT usan viñeta)</li>
+<li><input type="checkbox"> Cartel con <strong>3,08 m de altura</strong> a la vista en la cabina (gálibos y peajes)</li>
+<li><input type="checkbox"> Medir el <strong>toldo (awning)</strong> para los formularios de reserva</li>
 <li><input type="checkbox"> Kit bombilla, líquidos (aceite, refrigerante, limpiaparabrisas)</li>
 <li><input type="checkbox"> Calzos, nivelador, cuñas; alargador y adaptador CEE</li>
 <li><input type="checkbox"> Manguera agua potable; guantes vaciado WC</li>
@@ -402,6 +473,47 @@
 </div>
 </div>
 
+<h2>🛣️ Peajes en Francia e Italia</h2>
+<div class="tip"><strong>Buena noticia:</strong> ni Francia ni Italia usan viñeta. Se paga por tramo recorrido al salir, con tarjeta o efectivo. No hay que comprar nada por adelantado.</div>
+
+<h3>🚐 Tu vehículo: Benimar Sport 340 (capuchina)</h3>
+<table>
+<tr><th>Dato</th><th>Valor</th><th>Para qué lo necesitas</th></tr>
+<tr><td><strong>Longitud</strong></td><td><strong>6,76 m</strong></td><td>Reservas de camping y parcelas</td></tr>
+<tr><td><strong>Anchura</strong></td><td><strong>2,30 m</strong></td><td>Reservas y carreteras estrechas</td></tr>
+<tr style="background:#fdf0ec"><td><strong>Altura</strong></td><td><strong>3,08 m</strong></td><td><strong>Peajes franceses y gálibos</strong> (ver abajo)</td></tr>
+<tr><td>MMA / orden de marcha</td><td>3.500 kg / 3.020 kg</td><td>Restricciones de peso</td></tr>
+<tr><td>Plazas</td><td>5 (marcha y noche)</td><td>Formularios de reserva</td></tr>
+<tr><td>Tipo</td><td><strong>Camper / Motorhome</strong> (capuchina)</td><td>En formularios: <em>Camper</em>, nunca <em>Caravan</em></td></tr>
+<tr><td>Awning (toldo)</td><td><span class="badge r">medir</span> típico 3,5-4 m</td><td>Comprobar en la caja del toldo; si no se despliega, poner «None»</td></tr>
+</table>
+
+<h3>🇫🇷 Francia — clases por altura</h3>
+<table>
+<tr><th>Clase</th><th>Criterio</th><th>Aplica a</th></tr>
+<tr><td>Clase 1</td><td>Hasta 3,5 t y altura ≤ 2 m</td><td>Coches</td></tr>
+<tr><td>Clase 2</td><td>Hasta 3,5 t y altura <strong>entre 2 y 3 m</strong></td><td>Autocaravanas de perfil bajo</td></tr>
+<tr style="background:#fdf0ec"><td><strong>Clase 3</strong></td><td>Más de 3,5 t <strong>o</strong> altura <strong>≥ 3 m</strong></td><td><strong>⬅ LA TUYA: 3,08 m de altura</strong></td></tr>
+</table>
+<div class="warn"><strong>Con 3,08 m eres Clase 3 en Francia, por 8 centímetros.</strong> Es importante saberlo: existe un truco conocido por el que las capuchinas mal detectadas como Clase 3 pueden reclamar la Clase 2 pulsando el botón de asistencia y diciendo «camping-car» — <strong>ese truco NO te sirve</strong>, porque tu clasificación es correcta. Reclamar solo te hará perder tiempo en la cabina. Presupuesta el <strong>sobrecoste de más del 25 %</strong> respecto a Clase 2 en todos los peajes franceses (unos 5 € más por cada 80 km).</div>
+<div class="warn"><strong>Gálibo: 3,08 m te deja fuera de casi cualquier aparcamiento con barrera</strong> (lo habitual son 2,10-2,50 m). Afecta a parkings subterráneos y a muchos aparcamientos de playa. Los puntos del itinerario están bien (Portlligat es una explanada sin barrera, y las áreas son al aire libre), pero tenlo presente al improvisar paradas. Lleva el <strong>3,08 apuntado en la cabina</strong>, a la vista.</div>
+
+<h3>🇮🇹 Italia — clases por altura del eje delantero</h3>
+<table>
+<tr><th>Clase</th><th>Criterio</th><th>Aplica a</th></tr>
+<tr><td>Classe A</td><td>Altura ≤ 1,30 m <strong>en la vertical del eje delantero</strong></td><td>Coches</td></tr>
+<tr style="background:#eef8f0"><td><strong>Classe B</strong></td><td>Altura <strong>&gt; 1,30 m</strong> en la vertical del eje delantero</td><td><strong>Autocaravanas, furgonetas y SUV grandes ← la tuya</strong></td></tr>
+</table>
+<p class="meta">Italia no mide la altura total del vehículo como Francia, sino solo <strong>sobre el eje delantero</strong>. En la práctica, cualquier autocaravana entra en Classe B. Referencia orientativa: ~0,078 €/km para clase A; las clases superiores pagan más.</p>
+
+<h3>Recomendaciones prácticas</h3>
+<ul>
+<li><strong>Lleva efectivo y tarjeta.</strong> No todas las cabinas aceptan tarjetas extranjeras sin problemas.</li>
+<li><strong>Evita los carriles de telepeaje</strong> (Télépéage en Francia, Telepass en Italia, señalizados con «t» amarilla) si no tienes el dispositivo: no podrás pagar y bloquearás la salida.</li>
+<li><strong>Calcula el coste antes de salir</strong>: <a href="https://www.autoroutes.fr/">autoroutes.fr</a> (Francia) y <a href="https://www.autostrade.it/">autostrade.it</a> (Italia) tienen calculadoras por trayecto y clase de vehículo.</li>
+<li><strong>Tramos de peaje de tu ruta:</strong> AP-7 (España), A9 / A8 «La Provençale» (Francia, todo el trayecto costero), A10 «Autostrada dei Fiori» y A6 Torino-Savona (Italia). La etapa del 18 (Cumiana → Fréjus, ~400 km) es la de mayor gasto en peajes del viaje.</li>
+</ul>
+
 <h2>Avisos prácticos</h2>
 <div class="warn">
 <ul>
@@ -411,7 +523,7 @@
 <li><strong>Ferragosto (15 ago, sábado):</strong> bollino rosso en autopistas italianas de 7:00 a 13:00. Saliendo de Peymeinade a las 12:00 se evita esa franja. Tarde con tráfico intenso igualmente y comercios cerrados: lleva la cena resuelta.</li>
 <li><strong>Menton y centros históricos italianos:</strong> no metas la van; ZTL y calles estrechas.</li>
 <li><strong>Cataluña:</strong> multas de hasta 3.000 € por pernocta libre en espacios protegidos.</li>
-<li><strong>Etapa Cumiana → Agay (18 ago):</strong> ~4 h 30, la más larga. Salir a primera hora.</li>
+<li><strong>Etapa Cumiana → Fréjus (18 ago):</strong> ~4 h 30, la más larga. Salir a primera hora y confirmar la hora de check-in de La Baume.</li>
 <li><strong>Precios sin confirmar:</strong> entradas de Aquabrava y tarifa exacta del parking de Portlligat (datos públicos inconsistentes).</li>
 </ul>
 </div>
