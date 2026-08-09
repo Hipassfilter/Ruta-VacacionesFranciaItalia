@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruta autocaravana · 10–23 agosto 2026 · día a día</title>
+<style>
+  :root{
+    --azul:#1b6ca8; --azul2:#0e4d6b; --verde:#2e8b57; --arena:#f4ede0;
+    --tinta:#22303a; --gris:#5c6b74; --linea:#dfe6ea; --sol:#e8a33d; --rojo:#c0492f;
+    --rosa:#c4577c; --morado:#6b4f9e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+       color:var(--tinta);background:#fbfaf7;line-height:1.55}
+  header{background:linear-gradient(135deg,var(--azul2),var(--azul) 55%,var(--verde));
+         color:#fff;padding:34px 26px 28px}
+  header h1{margin:0 0 6px;font-size:1.6rem}
+  header p{margin:2px 0;opacity:.95}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px 60px}
+  h2{color:var(--azul2);border-bottom:3px solid var(--sol);padding-bottom:6px;margin-top:42px}
+  h3{color:var(--azul2);margin-bottom:4px}
+  .badge{display:inline-block;background:var(--sol);color:#3a2a00;font-weight:700;
+         border-radius:20px;padding:2px 11px;font-size:.76rem;margin:2px 3px 2px 0}
+  .badge.v{background:var(--verde);color:#fff}
+  .badge.r{background:var(--rojo);color:#fff}
+  .badge.a{background:var(--azul);color:#fff}
+  .badge.p{background:var(--rosa);color:#fff}
+  .badge.m{background:var(--morado);color:#fff}
+  .badge.g{background:var(--gris);color:#fff}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.88rem;background:#fff}
+  th,td{border:1px solid var(--linea);padding:8px 9px;text-align:left;vertical-align:top}
+  th{background:var(--arena);color:var(--azul2)}
+  .day{background:#fff;border:1px solid var(--linea);border-left:6px solid var(--azul);
+       border-radius:10px;padding:16px 20px;margin:16px 0;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+  .day.acuatico{border-left-color:var(--azul)}
+  .day.animales{border-left-color:var(--verde)}
+  .day.playa{border-left-color:var(--rosa)}
+  .day.transit{border-left-color:var(--gris)}
+  .day.amigos{border-left-color:var(--morado)}
+  .day.mix{border-left-color:var(--sol)}
+  .day h3{margin-top:0}
+  .day h3 .n{background:var(--azul2);color:#fff;border-radius:8px;padding:1px 10px;margin-right:8px;font-size:.85rem}
+  .meta{font-size:.85rem;color:var(--gris);margin:2px 0 10px}
+  .sched{list-style:none;padding-left:0;margin:8px 0}
+  .sched li{margin:6px 0;padding-left:74px;position:relative}
+  .sched li b.h{position:absolute;left:0;top:0;background:var(--arena);color:var(--azul2);
+       border-radius:5px;padding:1px 7px;font-size:.78rem;min-width:64px;text-align:center}
+  iframe.map{width:100%;height:200px;border:0;border-radius:8px;margin-top:10px;background:#eee}
+  .cols{display:flex;gap:16px;flex-wrap:wrap}
+  .cols>div{flex:1;min-width:240px}
+  .card{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:16px 18px;margin:12px 0}
+  ul{margin:6px 0 6px 2px;padding-left:20px}
+  li{margin:4px 0}
+  a{color:var(--azul)}
+  .tip{background:#eef6fb;border-left:4px solid var(--azul);padding:10px 14px;border-radius:6px;margin:10px 0}
+  .warn{background:#fdf0ec;border-left:4px solid var(--rojo);padding:10px 14px;border-radius:6px;margin:10px 0}
+  .gf{background:#eef8f0;border-left:4px solid var(--verde);padding:10px 14px;border-radius:6px;margin:10px 0}
+  .urgent{background:#fff4e0;border:2px solid var(--sol);padding:12px 16px;border-radius:8px;margin:12px 0}
+  .check li{list-style:none;margin-left:-18px}
+  .check input{margin-right:8px;transform:scale(1.15)}
+  .note{border:1px dashed var(--sol);border-radius:8px;padding:12px;background:#fffdf6;min-height:60px}
+  .phrase{font-family:Georgia,serif;font-style:italic;background:var(--arena);padding:8px 12px;border-radius:6px;margin:6px 0}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;margin:10px 0}
+  .legend span{display:flex;align-items:center;gap:6px}
+  .dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+  footer{color:var(--gris);font-size:.82rem;text-align:center;padding:24px}
+  @media print{iframe.map{display:none}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🚐 Ruta en autocaravana · 10 – 23 agosto 2026</h1>
+  <p>Cambrils → Costa Brava → Camargue → Peymeinade → Zoom Torino → Costa Azul → vuelta</p>
+  <p>2 adultos + niño de 5 años (celíaco) · 13 noches · ~2.200 km · ~25 h al volante</p>
+</header>
+
+<div class="wrap">
+
+<h2>🗺️ Ruta en Google Maps</h2>
+<div class="card">
+<p>Google Maps limita el número de paradas por enlace, así que la ruta va en <strong>dos tramos</strong>. Ábrelos en el móvil y guárdalos:</p>
+<p><a href="https://www.google.com/maps/dir/Cambrils/Roses,+Girona/Portlligat,+Cadaqués/Saintes-Maries-de-la-Mer/Peymeinade/Menton/Zoom+Torino,+Cumiana"><strong>▶ TRAMO 1 — IDA (10-15 ago)</strong></a><br>
+<span class="meta">Cambrils → Roses → Portlligat → Saintes-Maries → Peymeinade → Menton → Zoom Torino</span></p>
+<p><a href="https://www.google.com/maps/dir/Zoom+Torino,+Cumiana/Esterel+Caravaning,+Agay/Le+Grau-du-Roi/Réserve+Africaine+de+Sigean/Narbonne-Plage/L'Estartit/Cambrils"><strong>▶ TRAMO 2 — VUELTA (18-23 ago)</strong></a><br>
+<span class="meta">Zoom Torino → Agay → L'Espiguette → Sigean → Narbonne-Plage → L'Estartit → Cambrils</span></p>
+<div class="tip"><strong>Para tener todas las paradas en un solo mapa con notas:</strong> descarga el archivo <code>ruta-google-my-maps.csv</code> que acompaña a este documento e impórtalo en <a href="https://www.google.com/mymaps">Google My Maps</a> → <em>Crear un mapa nuevo</em> → <em>Importar</em> → selecciona el CSV → columna de ubicación: <strong>Direccion</strong> → título del marcador: <strong>Parada</strong>. Te queda un mapa con las 21 paradas, precios, horarios y avisos, que puedes abrir desde el móvil.</div>
+</div>
+
+<h2>Desglose día a día</h2>
+<table>
+<tr><th>Día</th><th>Tipo</th><th>Ruta</th><th>🚐 Conducción</th><th>Horario</th><th>País</th><th>Actividad</th><th>Dónde duermes</th><th>Precio</th><th>Sin gluten</th></tr>
+
+<tr><td><strong>Lun 10</strong></td><td><span class="badge p">Playa</span> <span class="badge v">Aves</span></td><td>Cambrils → Empuriabrava</td><td>~2 h 15<br><span class="meta">200 km</span></td><td>9:30 → 11:45</td><td>🇪🇸 <strong>España</strong></td><td>Tarde libre: <strong>Aiguamolls de l'Empordà</strong> (entrada gratis, 9-18:30) o playa de Empuriabrava</td><td>Área de Roses <span class="meta">(ver alternativas)</span></td><td>18 € aprox.</td><td>Fácil</td></tr>
+
+<tr><td><strong>Mar 11</strong></td><td><span class="badge">Acuático</span></td><td>— local —</td><td>~15 min<br><span class="meta">a Roses</span></td><td>abrir 10:00</td><td>🇪🇸 <strong>España</strong></td><td><strong>Aquabrava</strong> día completo (10-19h)</td><td>Autocaravaning Empuriabrava</td><td>~15 € + entradas</td><td>Fácil</td></tr>
+
+<tr><td><strong>Mié 12</strong></td><td><span class="badge p">Playa</span> <span class="badge m">Eclipse</span></td><td>Empuriabrava → Portlligat</td><td>~30 min<br><span class="meta">30 km</span></td><td>9:30 → 10:00</td><td>🇪🇸 <strong>España</strong></td><td>Coger sitio · Casa Dalí · Cadaqués · <strong>eclipse 20:28</strong></td><td>Parking Portlligat<br><span class="meta">42.295305, 3.286930</span></td><td>~10-20 €</td><td>Reservar cena</td></tr>
+
+<tr><td><strong>Jue 13</strong></td><td><span class="badge p">Playa</span></td><td>Portlligat → Saintes-Maries</td><td>~3 h<br><span class="meta">280 km</span></td><td>9:00 → 12:00</td><td>🇪🇸→🇫🇷 <strong>Francia</strong><br><span class="meta">cruce de frontera</span></td><td>Tarde de playa (acceso directo desde el área)</td><td><strong>Chemin du Clos du Rhône</strong>, 13460 Saintes-Maries<br><span class="meta">Park4Night</span></td><td>~9,50 €</td><td>Cocinar en van</td></tr>
+
+<tr><td><strong>Vie 14</strong></td><td><span class="badge v">Animales</span> <span class="badge m">Amigos</span></td><td>Saintes-Maries → Peymeinade</td><td>~3 h<br><span class="meta">250 km</span></td><td>14:00 → <strong>18:00</strong></td><td>🇫🇷 <strong>Francia</strong></td><td>Mañana: <strong>flamencos Pont de Gau</strong> · Tarde: viaje · Noche: amigos</td><td>Casa de amigos / área Grasse</td><td>—</td><td>Que reserven ellos</td></tr>
+
+<tr><td><strong>Sáb 15</strong></td><td><span class="badge g">Tránsito</span> <span class="badge r">Ferragosto</span></td><td>Peymeinade → Menton → Cumiana</td><td>~3 h 15<br><span class="meta">280 km</span></td><td><strong>12:00 → 17:00</strong><br><span class="meta">salida tardía tras la noche con amigos</span></td><td>🇫🇷→🇮🇹 <strong>Italia</strong><br><span class="meta">cruce en Ventimiglia ~14:30</span></td><td>Comida en <strong>Menton</strong> · cruce por Ventimiglia · llegada Italia</td><td>Área camper Zoom Torino</td><td>Combo desde 35 €/pers.</td><td><strong>La mejor</strong></td></tr>
+
+<tr><td><strong>Dom 16</strong></td><td><span class="badge v">Animales</span> <span class="badge">Acuático</span></td><td>— local —</td><td>0 km</td><td>10:00 → 18:00</td><td>🇮🇹 <strong>Italia</strong></td><td><strong>Zoom Torino día completo</strong>: hábitats, pingüinos, hipopótamos</td><td>Área camper Zoom Torino</td><td>20 €/pers. (26 € con piscinas)</td><td>Cena en Pinerolo</td></tr>
+
+<tr><td><strong>Lun 17</strong></td><td><span class="badge">Acuático</span></td><td>— local —</td><td>~15 min<br><span class="meta">a Pinerolo</span></td><td>libre</td><td>🇮🇹 <strong>Italia</strong></td><td>2º día de Zoom (piscinas, incluido en el combo) o día tranquilo</td><td>Área Zoom / Pinerolo / Varisella</td><td>10-35 €</td><td><strong>Cena fuera</strong>: Alexander o Turín</td></tr>
+
+<tr><td><strong>Mar 18</strong></td><td><span class="badge g">Tránsito</span> <span class="badge">Acuático</span></td><td>Cumiana → Agay</td><td><span class="badge r">~4 h 30</span><br><span class="meta">400 km</span></td><td>9:00 → 14:00</td><td>🇮🇹→🇫🇷 <strong>Francia</strong><br><span class="meta">cruce en Ventimiglia</span></td><td>Tarde: piscinas y toboganes del camping</td><td><strong>Esterel Caravaning</strong>, Agay</td><td>80 €</td><td>Crêperie de Gaëlle</td></tr>
+
+<tr><td><strong>Mié 19</strong></td><td><span class="badge">Acuático</span> <span class="badge p">Playa</span></td><td>— local —</td><td>0 km</td><td>libre</td><td>🇫🇷 <strong>Francia</strong></td><td>Parque acuático del camping + playa del Estérel</td><td><strong>Esterel Caravaning</strong>, Agay</td><td>80 €</td><td>Free d'Home (St-Raphaël)</td></tr>
+
+<tr><td><strong>Jue 20</strong></td><td><span class="badge p">Playa salvaje</span></td><td>Agay → L'Espiguette</td><td>~2 h 45<br><span class="meta">270 km</span></td><td>9:30 → 12:15</td><td>🇫🇷 <strong>Francia</strong></td><td>Tarde: dunas y playa infinita de L'Espiguette</td><td>Aire cercana <span class="badge r">verificar Park4Night</span></td><td>~10-15 €</td><td>Cocinar en van</td></tr>
+
+<tr><td><strong>Vie 21</strong></td><td><span class="badge v">Animales</span> <span class="badge m">Salinas rosas</span></td><td>L'Espiguette → Sigean</td><td>~1 h 30<br><span class="meta">120 km</span></td><td>9:30 → 11:00</td><td>🇫🇷 <strong>Francia</strong></td><td>Mañana: <strong>safari Sigean</strong> (en la van) · Tarde: <strong>Salin de Gruissan</strong> rosa</td><td>Narbonne-Plage (117 pl.) o Gruissan</td><td>8-15 €</td><td>Cocinar en van</td></tr>
+
+<tr><td><strong>Sáb 22</strong></td><td><span class="badge p">Playa</span></td><td>Gruissan → L'Estartit</td><td>~2 h<br><span class="meta">190 km</span></td><td>9:30 → 11:30</td><td>🇫🇷→🇪🇸 <strong>España</strong><br><span class="meta">cruce de frontera</span></td><td>Tarde de playa tranquila</td><td>Costa Brava Área, L'Estartit</td><td>12-20 €</td><td>Fácil</td></tr>
+
+<tr><td><strong>Dom 23</strong></td><td><span class="badge g">Vuelta</span></td><td>L'Estartit → Cambrils</td><td>~2 h<br><span class="meta">180 km</span></td><td>9:30 → 11:30</td><td>🇪🇸 <strong>España</strong></td><td>—</td><td>Casa</td><td>—</td><td>Casa</td></tr>
+
+<tr style="background:var(--arena)"><td colspan="3"><strong>TOTAL · 13 noches</strong></td><td><strong>~25 h</strong><br><span class="meta">~2.200 km</span></td><td colspan="2">🇪🇸 4 noches · 🇫🇷 6 · 🇮🇹 3<br><span class="meta">4 cruces de frontera</span></td><td colspan="4"><strong>Media ~2 h 30 por día de traslado · 4 días sin conducir nada (11, 16, 17, 19)</strong></td></tr>
+</table>
+
+<div class="legend">
+  <span><span class="dot" style="background:var(--azul)"></span> Acuático</span>
+  <span><span class="dot" style="background:var(--verde)"></span> Animales</span>
+  <span><span class="dot" style="background:var(--rosa)"></span> Playa</span>
+  <span><span class="dot" style="background:var(--morado)"></span> Amigos / especial</span>
+  <span><span class="dot" style="background:var(--gris)"></span> Tránsito</span>
+</div>
+
+<h2>🚐 Dónde dormir el 10-11 de agosto (alternativas)</h2>
+<table>
+<tr><th>Opción</th><th>Dónde</th><th>Precio</th><th>Servicios</th><th>Nota</th></tr>
+<tr style="background:#eef8f0"><td><strong>Área de acogida de autocaravanas de Roses</strong> <span class="badge v">recomendada</span></td><td>Roses, 1 km del centro</td><td>consultar</td><td>Abierta <strong>24 h, 365 días</strong></td><td><strong>A 300 m de la playa de Roses y Aquabrava está en Roses</strong>: el día 11 no hay que desplazarse</td></tr>
+<tr><td><strong>Autocaravaning Park Roses</strong></td><td>Roses · Park4Night ref. 17480</td><td><strong>18 €/día + 4 € luz</strong></td><td>Área completa</td><td>Catalogada como zona muy concurrida</td></tr>
+<tr><td><strong>La Gaviota</strong></td><td>Sant Pere Pescador</td><td>consultar</td><td>Duchas, vaciado, lavado de van, bar, restaurante, supermercado, parque infantil, vigilancia</td><td>Tipo camping, admite mascotas</td></tr>
+<tr><td><strong>Port Natura</strong></td><td>Sant Pere Pescador, isla fluvial</td><td>Zona de rotación, se paga por tiempo real</td><td>Puerto deportivo</td><td><span class="badge r">sin verificar</span> confirmar por teléfono</td></tr>
+<tr><td><strong>La Tallada d'Empordà</strong></td><td>Interior del Empordà</td><td>consultar</td><td>Baños, duchas calientes, agua, luz, vaciado, WiFi gratis</td><td>Entorno natural tranquilo, más lejos de la playa</td></tr>
+<tr><td><strong>Parking gratuito de Empuriabrava</strong></td><td>Entrada del núcleo</td><td><strong>Gratis</strong></td><td>Sin servicios</td><td>Plan B de emergencia</td></tr>
+<tr><td><strong>Autocaravaning Empuriabrava</strong></td><td>Empuriabrava, 63 plazas</td><td>~15 €</td><td>Luz, agua, vaciado, duchas, WiFi, recinto cerrado</td><td><span class="badge r">completo</span> según consulta</td></tr>
+</table>
+<div class="tip">En agosto y reservando con poca antelación, llama a varias en paralelo. Las municipales (Roses) funcionan sin reserva y abren 24 h, así que sirven de red de seguridad. Consulta disponibilidad en tiempo real en <strong>Park4Night</strong> y <strong>AreasAC</strong>.</div>
+
+<div class="urgent">
+<strong>⚠️ Reservar antes de salir</strong>
+<ul>
+<li><strong>Casa-Museo Dalí</strong> (12 ago) — reserva de día y hora obligatoria. Niño de 5 años gratis.</li>
+<li><strong>Alojamiento 10-11 ago</strong> — Autocaravaning Empuriabrava está completo. Ver tabla de alternativas arriba; la municipal de Roses abre 24 h sin reserva.</li>
+<li><strong>Esterel Caravaning</strong> (18-19 ago) — 160 € las 2 noches.</li>
+<li><strong>Zoom Torino</strong> — reserva de fecha obligatoria. Combo área camper + 2 días parque desde 35 €/persona.</li>
+<li><strong>Gafas de eclipse ISO 12312-2</strong>.</li>
+</ul>
+</div>
+
+<h2>Día a día detallado</h2>
+
+<div class="day playa">
+  <h3><span class="n">Lun 10</span> Cambrils → Empuriabrava</h3>
+  <div class="meta">~2 h 15 · 200 km · <span class="badge p">Playa</span> <span class="badge v">Aves</span></div>
+  <ul class="sched">
+    <li><b class="h">9:30</b> Salida de Cambrils.</li>
+    <li><b class="h">11:45</b> Llegada e instalación. <strong>Autocaravaning Empuriabrava está completo</strong> — alternativas por orden de preferencia:</li>
+  </ul>
+  <table>
+  <tr><th>Opción</th><th>Precio</th><th>Servicios</th><th>Por qué</th></tr>
+  <tr style="background:#eef8f0"><td><strong>Área de acogida de Roses</strong> (municipal) <span class="badge v">1ª opción</span></td><td>consultar</td><td>Abierta <strong>24 h, 365 días</strong>, sin reserva</td><td>A 300 m de la playa y <strong>Aquabrava está en Roses</strong>: el día 11 no hay que desplazarse</td></tr>
+  <tr><td><strong>Autocaravaning Park Roses</strong><br><span class="meta">Park4Night ref. 17480</span></td><td><strong>18 € + 4 € luz</strong></td><td>Área completa</td><td>Misma zona; catalogada como muy concurrida</td></tr>
+  <tr><td><strong>La Gaviota</strong><br><span class="meta">Sant Pere Pescador</span></td><td>consultar</td><td>Duchas, vaciado, lavado de van, bar, restaurante, supermercado, parque infantil, vigilancia</td><td>Servicios completos, admite mascotas</td></tr>
+  <tr><td><strong>Port Natura</strong><br><span class="meta">Sant Pere Pescador</span></td><td>por tiempo real de estancia</td><td>Puerto deportivo en isla fluvial</td><td><span class="badge r">sin verificar</span> confirmar por teléfono</td></tr>
+  <tr><td><strong>La Tallada d'Empordà</strong></td><td>consultar</td><td>Baños, duchas calientes, agua, luz, vaciado, WiFi</td><td>Tranquilo pero más al interior</td></tr>
+  <tr><td><strong>Parking gratuito de Empuriabrava</strong><br><span class="meta">entrada del núcleo</span></td><td><strong>Gratis</strong></td><td>Sin servicios</td><td>Plan B de emergencia</td></tr>
+  </table>
+  <ul class="sched">
+    <li><b class="h">16:00</b> Opción A: <strong>Parque Natural dels Aiguamolls de l'Empordà</strong>, pegado a Empuriabrava. Centro de visitantes El Cortalet abierto <strong>9:00-18:30</strong>, <strong>acceso gratuito</strong>. Observatorios de aves accesibles con carrito, mirador de 22 m en un antiguo silo de arroz, y trenecito en temporada alta. Lleva <strong>prismáticos y repelente de mosquitos</strong>.</li>
+    <li><b class="h">16:00</b> Opción B: playa de Empuriabrava o paseo por sus canales navegables.</li>
+    <li><b class="h">20:30</b> Cena. Castelló d'Empúries (pueblo medieval) está a 5 min si queréis cenar fuera.</li>
+  </ul>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Aiguamolls+de+l'Empordà+El+Cortalet&z=12&output=embed"></iframe>
+</div>
+
+<div class="day acuatico">
+  <h3><span class="n">Mar 11</span> Aquabrava (Roses)</h3>
+  <div class="meta">~15 min hasta el parque · <span class="badge">Día acuático</span></div>
+  <ul class="sched">
+    <li><b class="h">10:00</b> Apertura. Llegar pronto: en agosto se llena y el calor aprieta a mediodía.</li>
+    <li><b class="h">todo el día</b> Zonas <em>Pirate Island</em> (barco pirata, piscina de olas) y <em>Tropic Island</em>, con mini-toboganes y mini-raftings con flotador para peques.</li>
+    <li><b class="h">19:00</b> Cierre. Vuelta a Empuriabrava.</li>
+  </ul>
+  <p class="meta">Abierto hasta el 13 sep, 10:00-19:00 · <a href="https://www.aquabrava.com/">aquabrava.com</a></p>
+</div>
+
+<div class="day playa">
+  <h3><span class="n">Mié 12</span> Portlligat · Cadaqués · eclipse</h3>
+  <div class="meta">~30 min · 30 km · <span class="badge p">Playa</span> <span class="badge m">Eclipse</span></div>
+  <ul class="sched">
+    <li><b class="h">9:30</b> Salida hacia Portlligat.</li>
+    <li><b class="h">10:00</b> <strong>Coger sitio en el parking de Portlligat</strong> (coord. 42.295305, 3.286930). Único punto donde Cadaqués permite pernoctar en autocaravana. Suelo de arena, sin servicios. Se paga en el chiringuito Can Juli si no hay nadie del Ayuntamiento.</li>
+    <li><b class="h">mañana</b> Playa de Portlligat.</li>
+    <li><b class="h">tarde</b> <strong>Casa-Museo Dalí</strong> a 300 m (llegar 30 min antes de la hora reservada) y <strong>Cadaqués</strong> andando, 15-20 min.</li>
+    <li><b class="h">19:33</b> Comienza el eclipse parcial.</li>
+    <li><b class="h">20:28</b> <strong>Máximo: 98-100 % de ocultación.</strong> El Sol estará a menos de 5° del horizonte, casi tocando el mar.</li>
+  </ul>
+  <div class="warn">Para ver el máximo hace falta <strong>horizonte despejado al oeste</strong>, y la bahía de Portlligat/Cadaqués mira al este: la sierra de Rodes puede tapar el Sol antes. Subid a un punto alto de la carretera Cadaqués-Roses. <strong>Gafas homologadas ISO 12312-2 obligatorias</strong> durante toda la observación.</div>
+  <div class="warn">Con autocaravana <strong>no se puede circular por el casco de Cadaqués</strong>. Y del 20 jun al 31 ago la carretera al <strong>faro de Cap de Creus está cerrada a vehículos</strong>: se sube en lanzadera (8 €, pago in situ) desde el Parking 4 o Portlligat.</div>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Portlligat,+Cadaqués&z=13&output=embed"></iframe>
+</div>
+
+<div class="day playa">
+  <h3><span class="n">Jue 13</span> Portlligat → Saintes-Maries-de-la-Mer</h3>
+  <div class="meta">~3 h · 280 km · <span class="badge p">Playa</span></div>
+  <ul class="sched">
+    <li><b class="h">9:00</b> Salida.</li>
+    <li><b class="h">12:00</b> Llegada a <strong>Chemin du Clos du Rhône, 13460 Saintes-Maries-de-la-Mer</strong> (Park4Night). ~9,50 €/noche, servicios, acceso directo a la playa, a 2 km del pueblo.</li>
+    <li><b class="h">tarde</b> Playa. Los flamencos se dejan para mañana por la mañana.</li>
+  </ul>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Saintes-Maries-de-la-Mer&z=12&output=embed"></iframe>
+</div>
+
+<div class="day amigos">
+  <h3><span class="n">Vie 14</span> Flamencos → Peymeinade (amigos)</h3>
+  <div class="meta">~3 h · 250 km · <span class="badge v">Animales</span> <span class="badge m">Amigos</span></div>
+  <ul class="sched">
+    <li><b class="h">9:30</b> <strong>Parc Ornithologique de Pont de Gau</strong>, a 4 km: cientos de flamencos rosados, 60 ha, 7 km de senderos llanos. Parking gratuito.</li>
+    <li><b class="h">13:00</b> Comida y salida.</li>
+    <li><b class="h">14:00</b> Ruta hacia la Costa Azul.</li>
+    <li><b class="h">18:00</b> Llegada a <strong>6 Impasse du Hameau, 06530 Peymeinade</strong>.</li>
+  </ul>
+  <div class="tip">Pregunta a tus amigos por el acceso y aparcamiento de la autocaravana: las calles del interior de la Costa Azul suelen ser estrechas. Alternativa: áreas cerca de Grasse.</div>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Peymeinade,+France&z=13&output=embed"></iframe>
+</div>
+
+<div class="day transit">
+  <h3><span class="n">Sáb 15</span> Peymeinade → Menton → Cumiana <span class="badge r">Ferragosto</span></h3>
+  <div class="meta">~3 h 15 · 280 km · <span class="badge g">Tránsito</span></div>
+  <ul class="sched">
+    <li><b class="h">12:00</b> Salida de Peymeinade sin prisas, tras la mañana con los amigos.</li>
+    <li><b class="h">13:00</b> <strong>Menton</strong>: comida y paseo (jardines, casco de colores). Aparca en las afueras y entra andando — el centro está colapsado en agosto y es de calles estrechas.</li>
+    <li><b class="h">14:30</b> Cruce por Ventimiglia. Autopista de costa (A10) y luego A6 hacia Turín: <strong>sin puertos de montaña</strong>, todo túneles y viaductos.</li>
+    <li><b class="h">17:00</b> Llegada a <strong>Cumiana</strong>. Instalación en el área camper del propio Zoom (videovigilada, luz, carga y descarga).</li>
+  </ul>
+  <div class="tip"><strong>Salir a las 12:00 juega a favor.</strong> El 15 de agosto es <strong>Ferragosto</strong>, la mayor fiesta del verano en Italia, y en 2026 cae en sábado. La previsión oficial marca <strong>bollino rosso en las autopistas italianas de 7:00 a 13:00</strong>: saliendo a mediodía cruzáis la frontera hacia las 14:30 y os saltáis justo esa franja.</div>
+  <div class="warn">Aun así, la tarde del 15 también registra <strong>tráfico intenso</strong> (se solapan últimas salidas y primeros regresos). Cuenta con margen: la llegada puede irse a las 18:00. Además, muchos comercios y restaurantes cierran por Ferragosto — cena prevista en la autocaravana o comprado antes.</div>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Menton,+France&z=13&output=embed"></iframe>
+</div>
+
+<div class="day animales">
+  <h3><span class="n">Dom 16</span> Zoom Torino, día completo</h3>
+  <div class="meta">0 km · <span class="badge v">Animales</span> <span class="badge">Acuático</span></div>
+  <ul class="sched">
+    <li><b class="h">10:00</b> Apertura. Bioparque inmersivo sin jaulas: 300 animales de 84 especies en 12 hábitats africanos y asiáticos, 160.000 m².</li>
+    <li><b class="h">día</b> <strong>Bolder Beach</strong>: nadar junto a los pingüinos africanos · <strong>Malawi Beach</strong>: ver hipopótamos bajo el agua · <strong>Cascate Zambesi</strong>: zona acuática infantil. Charlas de biólogos a lo largo del día.</li>
+    <li><b class="h">18:00</b> Cierre (horario ampliado algunos días de verano).</li>
+    <li><b class="h">cena</b> Bajar a <strong>Pinerolo</strong> (15 min) — ver sección sin gluten.</li>
+  </ul>
+  <p class="meta">Entrada 20 €/persona (parque a pie) · 26 €/persona (parque + piscinas) · gratis menores de 4 · <a href="https://www.zoomtorino.it/">zoomtorino.it</a></p>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Zoom+Torino+Cumiana&z=12&output=embed"></iframe>
+</div>
+
+<div class="day acuatico">
+  <h3><span class="n">Lun 17</span> Día libre en Piamonte</h3>
+  <div class="meta">0-15 min · <span class="badge">Acuático</span></div>
+  <ul class="sched">
+    <li><b class="h">opción A</b> <strong>Segundo día en Zoom</strong> centrado en las piscinas y zonas de agua. El combo del área camper ya incluye 2 días consecutivos de parque, así que no cuesta más.</li>
+    <li><b class="h">opción B</b> Día tranquilo en la autocaravana + tarde en <strong>Pinerolo</strong> o <strong>Turín</strong>.</li>
+    <li><b class="h">cena</b> La mejor noche del viaje para comer fuera sin gluten.</li>
+  </ul>
+</div>
+
+<div class="day acuatico">
+  <h3><span class="n">Mar 18</span> Cumiana → Agay (Esterel Caravaning)</h3>
+  <div class="meta">~4 h 30 · 400 km · <span class="badge r">etapa más larga</span> <span class="badge">Acuático</span></div>
+  <ul class="sched">
+    <li><b class="h">9:00</b> Salida temprano. Ruta por Savona y la costa de Liguria (A6 + A10), sin puertos.</li>
+    <li><b class="h">14:00</b> Llegada a <strong>Esterel Caravaning</strong> (Agay, St-Raphaël), 5★, 19 ha, 164 plazas de autocaravana.</li>
+    <li><b class="h">tarde</b> Parque acuático del camping: <strong>tobogán de 72 m con looping</strong>, dos pentagliss grandes, zona de toboganes infantiles, Black Hole, pataugeoire cubierta y 5 piscinas (2 climatizadas).</li>
+  </ul>
+  <div class="tip">Con paradas reales (gasolina, baños, estirar piernas), calcula ~5 h 30 de jornada. Sal a primera hora para evitar el calor de mediodía.</div>
+  <p class="meta">80 €/noche · <a href="https://www.esterel-caravaning.fr/">esterel-caravaning.fr</a></p>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Esterel+Caravaning+Agay&z=12&output=embed"></iframe>
+</div>
+
+<div class="day acuatico">
+  <h3><span class="n">Mié 19</span> Agay: toboganes y playa</h3>
+  <div class="meta">0 km · <span class="badge">Acuático</span> <span class="badge p">Playa</span></div>
+  <ul class="sched">
+    <li><b class="h">mañana</b> Parque acuático del camping.</li>
+    <li><b class="h">tarde</b> Playa del <strong>Estérel</strong>: calas de roca roja (Le Dramont, Anthéor). Llegar temprano, en agosto se llenan. Escarpines recomendables.</li>
+  </ul>
+  <div class="tip">Peymeinade está a ~1 h por si repetís con los amigos.</div>
+</div>
+
+<div class="day playa">
+  <h3><span class="n">Jue 20</span> Agay → L'Espiguette (Le Grau-du-Roi)</h3>
+  <div class="meta">~2 h 45 · 270 km · <span class="badge p">Playa salvaje</span></div>
+  <ul class="sched">
+    <li><b class="h">9:30</b> Salida.</li>
+    <li><b class="h">12:15</b> Llegada a <strong>L'Espiguette</strong>: kilómetros de dunas doradas sin edificios, la playa más amplia y salvaje de la costa occitana.</li>
+    <li><b class="h">tarde</b> Playa y dunas.</li>
+  </ul>
+  <div class="warn">El parking de la playa es de pago y <strong>restringe la pernocta</strong>. Localiza una aire cercana en <strong>Park4Night</strong> antes de llegar. Alternativa con plaza garantizada: área de <strong>Carnon/Palavas</strong> (130 plazas, servicios completos, playa poco profunda ideal para el niño), aunque es zona urbana y concurrida.</div>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Plage+de+l'Espiguette&z=12&output=embed"></iframe>
+</div>
+
+<div class="day mix">
+  <h3><span class="n">Vie 21</span> Safari de Sigean + salinas rosas de Gruissan</h3>
+  <div class="meta">~1 h 30 · 120 km · <span class="badge v">Animales</span> <span class="badge m">Salinas rosas</span></div>
+  <ul class="sched">
+    <li><b class="h">9:30</b> Salida.</li>
+    <li><b class="h">11:00</b> <strong>Réserve Africaine de Sigean</strong>: safari de 7,5 km que se recorre <strong>dentro de la propia autocaravana</strong> (~1 h): leones, jirafas, cebras, ñus, avestruces. Más zona a pie. 3.800 animales en 300 ha. Safari abierto 9:00-17:30 en agosto. <br><span class="meta">34 €/adulto · 24 €/niño 4-14 · gratis &lt;4</span></li>
+    <li><b class="h">16:00</b> <strong>Salin de Gruissan</strong>, a 15 min. El agua rosa la produce el alga <em>Dunaliella salina</em>, rica en betacaroteno, que resiste concentraciones altísimas de sal. <strong>El rosa es más intenso en verano.</strong> Visita guiada a pie de 1h15; también hay visitas en patinete eléctrico todoterreno. Punto de observación de <strong>flamencos</strong>: la misma alga alimenta a los crustáceos de los que ellos se alimentan, y de ahí su color.<br><span class="meta">12,80 € adulto · 9,90 € (8-13) · <strong>gratis hasta 7 años</strong></span></li>
+    <li><b class="h">noche</b> <strong>Narbonne-Plage</strong> (117 plazas, 10 €/24 h, sin reservas, pago con tarjeta al salir) o Gruissan (8-15 €).</li>
+  </ul>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=Salin+de+Gruissan&z=12&output=embed"></iframe>
+</div>
+
+<div class="day playa">
+  <h3><span class="n">Sáb 22</span> Gruissan → L'Estartit</h3>
+  <div class="meta">~2 h · 190 km · <span class="badge p">Playa</span></div>
+  <ul class="sched">
+    <li><b class="h">9:30</b> Salida.</li>
+    <li><b class="h">11:30</b> Llegada a <strong>Costa Brava Área</strong> (L'Estartit): recinto privado vallado, suelo nivelado, iluminación nocturna, check-in automatizado 7-23 h. Servicios del pueblo a 400 m.</li>
+    <li><b class="h">tarde</b> Playa larga frente a las Illes Medes. Última noche del viaje.</li>
+  </ul>
+  <p class="meta">12-20 €/noche según parcela (+2-8 € fines de semana, +4 € electricidad)</p>
+  <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=L'Estartit&z=12&output=embed"></iframe>
+</div>
+
+<div class="day transit">
+  <h3><span class="n">Dom 23</span> L'Estartit → Cambrils</h3>
+  <div class="meta">~2 h · 180 km</div>
+  <ul class="sched"><li><b class="h">9:30</b> Salida · <b class="h">11:30</b> En casa.</li></ul>
+</div>
+
+<h2>Sin gluten: dónde comer</h2>
+<div class="gf">
+<p><strong>Reparto del viaje:</strong> 4 noches España · 6 Francia · 3 Italia. Regla práctica: <strong>cocinar en la van en Francia</strong>, y concentrar las cenas fuera en Italia (15-17 ago) y España.</p>
+</div>
+<table>
+<tr><th>Dónde</th><th>Local</th><th>Detalle</th></tr>
+<tr><td><strong>Pinerolo</strong> (15 min de Cumiana)</td><td><em>Alexander</em>, Via Achille Midana 47</td><td>Pizzas sin gluten</td></tr>
+<tr><td><strong>Turín</strong></td><td><em>La Locanda del Pentegallo</em>, Via Alessandro Volta 3</td><td>Menú <strong>100 % sin gluten certificado AIC</strong>, pizza en horno de leña</td></tr>
+<tr><td><strong>Fréjus</strong></td><td><em>La Crêperie de Gaëlle</em></td><td>Crêpes sin gluten y sin lactosa, vista al puerto</td></tr>
+<tr><td><strong>Saint-Raphaël</strong></td><td><em>Free d'Home</em></td><td>Panadería/pastelería <strong>100 % sin gluten</strong>, también pan y pizzas</td></tr>
+<tr><td colspan="3"><span class="badge r">Aviso</span> <strong>Cumiana no tiene restaurantes sin gluten registrados</strong>: planifica las cenas hacia Pinerolo o Turín. En Saintes-Maries, L'Espiguette y Gruissan tampoco hay locales certificados verificados — cocinar en la van.</td></tr>
+</table>
+<p><strong>Apps:</strong> <em>AIC Mobile</em> (Italia) · <em>AFDIAG / Gluton</em> (Francia). <strong>Despensa:</strong> compra sin gluten amplia en España antes de salir el 10 — debe cubrir Camargue, Peymeinade y toda la vuelta francesa.</p>
+<p class="phrase">🇫🇷 «Bonjour, mon enfant est cœliaque : il ne peut manger aucune trace de gluten (blé, orge, seigle). Attention à la contamination croisée. Merci.»</p>
+<p class="phrase">🇮🇹 «Buongiorno, mio figlio è celiaco: non può mangiare glutine (grano, orzo, segale). Attenzione alla contaminazione. Avete piatti certificati AIC? Grazie.»</p>
+
+<h2>✅ Checklist de la autocaravana</h2>
+<div class="cols">
+<div class="card"><h3>Documentación y van</h3>
+<ul class="check">
+<li><input type="checkbox"> DNI/pasaportes, permiso de conducir, tarjeta sanitaria europea (TSE)</li>
+<li><input type="checkbox"> Seguro y asistencia en carretera (cobertura Italia)</li>
+<li><input type="checkbox"> Ficha técnica, ITV, triángulos, chalecos reflectantes (2)</li>
+<li><input type="checkbox"> Peajes: efectivo y tarjeta para autopistas FR e IT</li>
+<li><input type="checkbox"> Kit bombilla, líquidos (aceite, refrigerante, limpiaparabrisas)</li>
+<li><input type="checkbox"> Calzos, nivelador, cuñas; alargador y adaptador CEE</li>
+<li><input type="checkbox"> Manguera agua potable; guantes vaciado WC</li>
+<li><input type="checkbox"> Líquido WC químico, papel disgregable, aditivo aguas grises</li>
+<li><input type="checkbox"> Apps: <strong>Park4Night</strong>, AreasAC, Google Maps offline</li>
+</ul>
+</div>
+<div class="card"><h3>Niño de 5 años</h3>
+<ul class="check">
+<li><input type="checkbox"> Silla/alzador homologado</li>
+<li><input type="checkbox"> Bañadores, manguitos/flotador, <strong>escarpines</strong> (roca del Estérel)</li>
+<li><input type="checkbox"> Crema solar alta, gorra, gafas de sol, after-sun</li>
+<li><input type="checkbox"> <strong>Gafas de eclipse ISO 12312-2</strong> (12 ago)</li>
+<li><input type="checkbox"> <strong>Prismáticos</strong> (Aiguamolls, Pont de Gau, Gruissan)</li>
+<li><input type="checkbox"> Chanclas, muda extra, toallas de playa</li>
+<li><input type="checkbox"> Juegos de viaje, cuentos, tablet + auriculares</li>
+<li><input type="checkbox"> Botiquín pediátrico (paracetamol, antihistamínico, tiritas, suero)</li>
+<li><input type="checkbox"> <strong>Repelente de mosquitos</strong> (Aiguamolls y Camargue)</li>
+</ul>
+</div>
+</div>
+<div class="cols">
+<div class="card"><h3>Cocina / sin gluten</h3>
+<ul class="check">
+<li><input type="checkbox"> Despensa SG amplia comprada en España antes de salir</li>
+<li><input type="checkbox"> Tabla y cuchillo <em>exclusivos SG</em></li>
+<li><input type="checkbox"> Bolsas de tostado SG, utensilios propios</li>
+<li><input type="checkbox"> Nevera con bloques de frío; bombonas de gas de repuesto</li>
+<li><input type="checkbox"> Tarjetas de celiaquía FR/IT impresas</li>
+<li><input type="checkbox"> Snacks SG y agua para los trayectos</li>
+</ul>
+</div>
+<div class="card"><h3>Confort</h3>
+<ul class="check">
+<li><input type="checkbox"> Toldo, sillas y mesa plegables, esterilla</li>
+<li><input type="checkbox"> Ventilador USB / climatización</li>
+<li><input type="checkbox"> Mosquiteras para ventanas</li>
+<li><input type="checkbox"> Powerbank, cargadores, regleta</li>
+<li><input type="checkbox"> Linternas/frontal, pilas</li>
+<li><input type="checkbox"> Bolsas de basura, detergente biodegradable, tendedero</li>
+<li><input type="checkbox"> Efectivo en euros (áreas y parkings sin tarjeta)</li>
+</ul>
+</div>
+</div>
+
+<h2>Avisos prácticos</h2>
+<div class="warn">
+<ul>
+<li><strong>Cadaqués:</strong> prohibido circular con autocaravana por el casco. Portlligat no se reserva — primero en llegar, antes de las 13 h.</li>
+<li><strong>Cap de Creus:</strong> carretera al faro cerrada a vehículos del 20 jun al 31 ago; lanzadera 8 €.</li>
+<li><strong>Eclipse del 12:</strong> horizonte despejado al oeste y gafas homologadas.</li>
+<li><strong>Ferragosto (15 ago, sábado):</strong> bollino rosso en autopistas italianas de 7:00 a 13:00. Saliendo de Peymeinade a las 12:00 se evita esa franja. Tarde con tráfico intenso igualmente y comercios cerrados: lleva la cena resuelta.</li>
+<li><strong>Menton y centros históricos italianos:</strong> no metas la van; ZTL y calles estrechas.</li>
+<li><strong>Cataluña:</strong> multas de hasta 3.000 € por pernocta libre en espacios protegidos.</li>
+<li><strong>Etapa Cumiana → Agay (18 ago):</strong> ~4 h 30, la más larga. Salir a primera hora.</li>
+<li><strong>Precios sin confirmar:</strong> entradas de Aquabrava y tarifa exacta del parking de Portlligat (datos públicos inconsistentes).</li>
+</ul>
+</div>
+
+<h2>📝 Notas</h2>
+<div class="note" contenteditable="true">Reservas, confirmaciones, presupuesto…</div>
+
+<footer>
+Itinerario orientativo · verifica horarios, precios y normativa de pernocta antes de salir · distancias y tiempos aproximados sin paradas.
+</footer>
+
+</div>
+</body>
+</html>
